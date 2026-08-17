@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="quiz-container">
+
+        <!-- Start Screen -->
+
+        <div id="startScreen" class="screen">
+
+            <div class="quiz-icon">
+                ?
+            </div>
+
+            <h1>Quick Quiz</h1>
+
+            <p>
+                Test your knowledge with these simple questions.
+            </p>
+
+            <button id="startBtn" class="primary-btn">
+                Start Quiz
+            </button>
+
+        </div>
+
+
+        <!-- Quiz Screen -->
+
+        <div id="quizScreen" class="screen hidden">
+
+            <div class="quiz-header">
+
+                <span id="questionNumber">
+                    Question 1 of 5
+                </span>
+
+                <span id="score">
+                    Score: 0
+                </span>
+
+            </div>
+
+
+            <!-- Progress Bar -->
+
+            <div class="progress-container">
+
+                <div
+                    id="progressBar"
+                    class="progress-bar">
+                </div>
+
+            </div>
+
+
+            <!-- Question -->
+
+            <h2 id="question">
+                Question goes here
+            </h2>
+
+
+            <!-- Answer Buttons -->
+
+            <div id="answers" class="answers"></div>
+
+
+            <!-- Next Button -->
+
+            <button
+                id="nextBtn"
+                class="primary-btn next-btn hidden">
+                Next Question
+            </button>
+
+        </div>
+
+
+        <!-- Result Screen -->
+
+        <div id="resultScreen" class="screen hidden">
+
+            <div class="result-icon">
+                🎉
+            </div>
+
+            <h1>Quiz Completed!</h1>
+
+            <p>Your final score is:</p>
+
+            <div id="finalScore" class="final-score">
+                0 / 5
+            </div>
+
+            <p id="resultMessage"></p>
+
+            <button
+                id="restartBtn"
+                class="primary-btn">
+                Try Again
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
